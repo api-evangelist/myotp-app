@@ -1,4 +1,4 @@
-# BroadNet Technologies LLC
+# MyOTP.App
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -66,11 +66,11 @@
 
 BroadNet Technologies LLC offers MyOTP.App, a multi‑channel OTP verification service supporting SMS, WhatsApp and Telegram. It enables developers to add two‑factor authentication quickly with automatic fallback, trial credits, and a free starter tier. The platform emphasizes security, fraud minimization, and easy integration for apps seeking robust user verification.
 
-**Areas:** OTP · Two-Factor Authentication · SMS · WhatsApp · Telegram · API · Security
+**Areas:** OTP · Two-Factor Authentication · SMS · WhatsApp · Telegram · Security
 
-## BroadNet Technologies LLC on APIs.io
+## MyOTP.App on APIs.io
 
-Everything profiled for BroadNet Technologies LLC is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/myotp-app/](https://apis.io/providers/myotp-app/)** — or go straight to one of the APIs or properties below.
+Everything profiled for MyOTP.App is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/myotp-app/](https://apis.io/providers/myotp-app/)** — or go straight to one of the APIs or properties below.
 
 ### APIs (1)
 
@@ -84,16 +84,16 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [BroadNet Technologies LLC Authentication](https://apis.io/security/myotp-app/myotp-app-authentication/)
-- [BroadNet Technologies LLC Domain Security](https://apis.io/security/myotp-app/myotp-app-domain-security/)
-- [BroadNet Technologies LLC Trust Center](https://apis.io/security/myotp-app/myotp-app-trust-center/)
-- [BroadNet Technologies LLC Vulnerability Disclosure](https://apis.io/security/myotp-app/myotp-app-vulnerability-disclosure/)
+- [MyOTP.App Authentication](https://apis.io/security/myotp-app/myotp-app-authentication/)
+- [MyOTP.App Domain Security](https://apis.io/security/myotp-app/myotp-app-domain-security/)
+- [MyOTP.App Trust Center](https://apis.io/security/myotp-app/myotp-app-trust-center/)
+- [MyOTP.App Vulnerability Disclosure](https://apis.io/security/myotp-app/myotp-app-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [BroadNet Technologies LLC Plans Pricing](https://apis.io/plans/myotp-app/myotp-app-plans-pricing/)
+- [MyOTP.App Plans Pricing](https://apis.io/plans/myotp-app/myotp-app-plans-pricing/)
 
 ## Where to find this API
 
@@ -109,25 +109,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 28.6** — thin · rubric 0.28.0 · scored 2026-11-19
+**Kin Score 29.9** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 67.9 |
+| Discoverability | 75.0 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 9.5 |
 | Developer ergonomics | 38.1 |
-| Access clarity | 63.4 |
+| Access clarity | 66.0 |
 
-**Agent readiness 5.6** — agent-aware
+**Agent readiness 2.5** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | — |
 | Agentic Access | — |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
 | Error Semantics | — |
@@ -146,6 +146,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
 | MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 22.5** — Telecommunications
 
@@ -155,7 +159,7 @@ The rubric is published at [github.com/api-evangelist/kin-score](https://github.
 
 API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
 
-The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for BroadNet Technologies LLC: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for MyOTP.App: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
 
 ## Open an issue
 
